@@ -1,0 +1,1 @@
+<img src="img/Section.png" style="width: 400px">
